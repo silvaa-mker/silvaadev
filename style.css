@@ -226,3 +226,237 @@ footer {
 .menu a.ativo {
     color: #6595ff;
 }
+
+/* CORREÇÃO VISUAL E RESPONSIVIDADE */
+
+html {
+    background-color: #101827;
+}
+
+body {
+    background-color: #101827 !important;
+    color: #ffffff;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* CELULARES */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        background: #101827 !important;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .inicio {
+        min-height: 80vh;
+        padding: 60px 25px;
+    }
+
+    .conteudo {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .conteudo h2 {
+        font-size: 23px;
+    }
+
+    .conteudo p {
+        font-size: 15px;
+    }
+
+    .botoes {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .botao {
+        text-align: center;
+        width: 100%;
+    }
+
+    .sobre,
+    .projetos,
+    .contato {
+        padding: 65px 25px;
+    }
+
+    .projeto-card {
+        width: 100%;
+    }
+
+}
+
+.projeto-card {
+    background: #1a2638;
+    border: 1px solid #29374d;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.projeto-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.projeto-card span {
+    display: block;
+    color: #6595ff;
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+.projeto-card a {
+    color: white;
+    text-decoration: none;
+    background: #3979ea;
+    padding: 10px 18px;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+.projeto-card:hover {
+    transform: translateY(-5px);
+    border-color: #6595ff;
+}
+
+/* SEÇÃO DE PROJETOS */
+
+.projetos h2 {
+    font-size: 38px;
+    margin-top: 15px;
+}
+
+.projetos h2 span {
+    color: #6595ff;
+}
+
+.descricao-projetos {
+    color: #aebbd0;
+    margin: 20px auto 45px;
+}
+
+/* GRADE */
+
+.projetos-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* CARTÕES */
+
+.projeto-card {
+    background: #1a2638;
+    border: 1px solid #29374d;
+    border-radius: 18px;
+    padding: 18px;
+    text-align: left;
+    transition: 0.3s;
+    width: 100%;
+    margin: 0;
+}
+
+.projeto-card:hover {
+    transform: translateY(-7px);
+    border-color: #6595ff;
+}
+
+/* IMAGENS */
+
+.projeto-imagem {
+    width: 100%;
+    height: 160px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #27374d;
+    margin-bottom: 20px;
+}
+
+.projeto-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* TEXTOS */
+
+.projeto-card h3 {
+    margin-bottom: 12px;
+    color: white;
+}
+
+.projeto-card p {
+    color: #aebbd0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+.projeto-card .tecnologias {
+    display: block;
+    color: #6595ff;
+    font-size: 12px;
+    margin: 18px 0;
+}
+
+/* BOTÃO */
+
+.projeto-card a {
+    display: inline-block;
+    background: #3979ea;
+    color: white;
+    text-decoration: none;
+    padding: 11px 19px;
+    border-radius: 50px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.projeto-card a:hover {
+    background: #5590ff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+    .projetos-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .projetos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projetos h2 {
+        font-size: 30px;
+    }
+}

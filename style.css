@@ -500,4 +500,48 @@ html {
 .projeto-card:nth-child(3) {
     transition-delay: 0.30s;
 }
+.sobre h2::after {
+    content: "";
+    display: block;
+    width: 180px;
+    height: 50px;
+    background: #3979ea;
+    margin: -2px auto 0;
+    border-radius: 10px;
+    position: relative;
+    z-index: -1;
+}
+.sobre h2 {
+    text-align: center;
+    font-size: 42px;
+    position: relative;
+    z-index: 1;
+}
+/* CARD DO SOBRE MIM */
 
+.sobre h2::after {
+    content: none;
+}
+
+.sobre p {
+    max-width: 750px;
+    width: 100%;
+    margin: 25px auto 0;
+    padding: 25px 28px;
+
+    background: #182438;
+    border: 1px solid #29374d;
+    border-radius: 16px;
+
+    color: #aebbd0;
+    font-size: 16px;
+    line-height: 1.9;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+    .sobre p:hover {
+    transform: scale(1.05);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
